@@ -1,0 +1,1 @@
+ALTER TABLE public.documentos_matriz ADD CONSTRAINT documentos_matriz_nome_projeto_unique UNIQUE (nome_projeto);

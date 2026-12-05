@@ -1,0 +1,1 @@
+ALTER TABLE public.repositorio_github ADD COLUMN IF NOT EXISTS webhook text DEFAULT 'https://n8n-n8n-start.yh11mi.easypanel.host/webhook/cria_credencial_github';

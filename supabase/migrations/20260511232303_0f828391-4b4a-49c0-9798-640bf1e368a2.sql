@@ -1,0 +1,1 @@
+ALTER TABLE public.supabase ADD COLUMN token_supabase text;
